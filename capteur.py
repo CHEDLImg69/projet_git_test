@@ -1,3 +1,3 @@
-print ("welcw")
+print ("wel")
 print("hi")
 
